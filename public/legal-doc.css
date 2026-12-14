@@ -5,6 +5,10 @@
   --lx-muted: #94a3b8;
   --lx-accent: #67e8f9;
   --lx-border: rgba(255, 255, 255, 0.1);
+  /* 敏感个人信息突出展示：加粗 + 增大字号 + 醒目标色（渠道审核要求） */
+  --lx-strong: #fbbf24;
+  --lx-strong-bg: rgba(251, 191, 36, 0.1);
+  --lx-strong-border: rgba(251, 191, 36, 0.6);
 }
 
 * {
@@ -100,6 +104,52 @@ body {
 
 .lx-legal-footer a:hover {
   color: var(--lx-accent);
+}
+
+.lx-legal-sensitive {
+  font-weight: 800;
+  font-size: 1.14em;
+  color: var(--lx-strong);
+  letter-spacing: 0.01em;
+}
+
+.lx-legal-emphasis {
+  font-weight: 800;
+  font-size: 1.05em;
+  color: var(--lx-strong);
+}
+
+.lx-legal-highlight {
+  margin: 1.75rem 0 2rem;
+  padding: 1.15rem 1.35rem 1.35rem;
+  border: 1px solid var(--lx-strong-border);
+  border-radius: 0.75rem;
+  background: var(--lx-strong-bg);
+}
+
+.lx-legal-highlight h2 {
+  margin: 0 0 0.75rem;
+  font-size: 1.15rem;
+  font-weight: 800;
+  color: var(--lx-strong);
+}
+
+.lx-legal-highlight p,
+.lx-legal-highlight li {
+  color: rgba(226, 232, 240, 0.92);
+}
+
+.lx-legal-highlight ul {
+  padding-left: 1.25rem;
+}
+
+.lx-legal-highlight li {
+  margin-bottom: 0.65rem;
+  line-height: 1.8;
+}
+
+.lx-legal-highlight li:last-child {
+  margin-bottom: 0;
 }
 
 .lx-legal-table-wrap {
